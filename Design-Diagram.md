@@ -1,1 +1,2 @@
 ![](SoftwareEngineering-cs431/CareerFairTracker/app/assets/images/design_diagram.jpg)
+![Design Diagram](https://github.com/clarkmyfancy/SoftwareEngineering-cs431/CareerFairTracker/app/assets/images/design_diagram.jpg)
