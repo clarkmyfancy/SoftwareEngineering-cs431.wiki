@@ -1,1 +1,1 @@
-[[CareerFairTracker/app/assets/images/design_diagram.jpg]]
+![](SoftwareEngineering-cs431/CareerFairTracker/app/assets/images/design_diagram.jpg)
