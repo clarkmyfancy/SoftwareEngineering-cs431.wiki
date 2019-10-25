@@ -1,1 +1,1 @@
-![](design_diagram.jpg)Welcome to the SoftwareEngineering-cs431 wiki!
+[[CareerFairTracker/app/assets/images/design_diagram.jpg]]
